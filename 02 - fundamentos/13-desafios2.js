@@ -67,3 +67,14 @@ if (num > 10 && num < 20) {
 } else {
   console.log("Seu número é nada");
 }
+
+// Colocar o ">=" e "<=" no if do desafio 2 e o duplo igual no else if
+
+let nome = "Gabriel";
+let sobreNome = "Barbosa";
+
+if (nome === sobreNome) {
+  console.log("Os nomes são iguais");
+} else {
+  console.log("Os nomes são diferentes");
+}
