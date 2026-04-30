@@ -16,6 +16,15 @@ console.log(media(numeros));
 const maior = (texto) => texto.toUpperCase();
 console.log(maior("Gabriel"));
 
+ou;
+
+function converterParaMaiuscula(str) {
+  return str.tuUpperCase();
+}
+
+console.log(converterParaMaiuscula("Olá, mundo!"));
+console.log(converterParaMaiuscula("JavaScript é incrivel!!"));
+
 // Desafio 4
 
 const ehPrimo = (num) => {
